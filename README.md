@@ -383,7 +383,7 @@ rm -rf lib/account-abstraction/contracts/test
 
 ## 📄 许可证
 
-MIT License
+MITNC-1.0 (`LICENSE`)
 
 ## 🔗 相关链接
 
